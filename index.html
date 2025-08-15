@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMOLED Dark Homepage</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="clock-container">
+        <div class="clock">
+            <span id="hours">00</span>:<span id="minutes">00</span>
+            <span class="seconds" id="seconds">00</span>
+        </div>
+        <div class="user-name">Zubair</div>
+    </div>
+    <div class="profile-icon">
+        <img src="pfp.jpg" alt="Profile">
+    </div>
+</header>
+
+<form id="searchForm" class="search-section">
+    <div class="search-container">
+        <span class="material-icons">search</span>
+        <input type="text" id="searchBox" class="search-box" placeholder="Search...">
+        <span class="material-icons">mic</span>
+        <span class="material-icons">camera_alt</span>
+    </div>
+</form>
+<div class="shortcuts">
+    <a href="https://www.instagram.com" target="_blank" class="shortcut"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.whatsapp.com" target="_blank" class="shortcut"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.youtube.com" target="_blank" class="shortcut"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.facebook.com" target="_blank" class="shortcut"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://github.com" target="_blank" class="shortcut"><i class="fab fa-github"></i></a>
+
+    <a href="https://www.google.com" target="_blank" class="shortcut"><i class="fab fa-google"></i></a>
+    <a href="https://twitter.com" target="_blank" class="shortcut"><i class="fab fa-x-twitter"></i></a>
+    <a href="https://www.linkedin.com" target="_blank" class="shortcut"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://www.spotify.com" target="_blank" class="shortcut"><i class="fab fa-spotify"></i></a>
+    <a href="https://mail.google.com" target="_blank" class="shortcut"><i class="fab fa-google-plus-g"></i></a>
+</div>
+<div class="calendar-container">
+    <div class="calendar-header">
+        <button id="prevMonth">&#10094;</button>
+        <div id="monthYear"></div>
+        <button id="nextMonth">&#10095;</button>
+    </div>
+    <div class="calendar-grid" id="calendarDays">
+        <!-- Days will be injected here -->
+    </div>
+</div>
+<div class="weather-widget" id="weatherWidget">
+  <h2>Bhopal Weather</h2>
+  <div class="weather-details">
+    <div class="temp" id="weatherTemp">--°C</div>
+    <div class="desc" id="weatherDesc">Loading...</div>
+  </div>
+  <div class="weather-refresh" id="reloadBtn">🔄 Refresh</div>
+</div>
+<div class="news-widget" id="newsWidget">
+  <div class="news-header">
+    <h2>Latest from HT (Bhopal)</h2>
+    <button id="reloadNews">🔄</button>
+  </div>
+  <ul class="news-list" id="newsList">
+    <li>Loading...</li>
+  </ul>
+</div>
+<!-- ====== PART 7: FOOTER INFO ====== -->
+<footer style="background-color:#000; color:#fff; padding:20px 0; margin-top:40px; text-align:center; border-top:1px solid rgba(255,255,255,0.1);">
+    <div style="display:flex; justify-content:center; gap:30px; align-items:center; flex-wrap:wrap;">
+        
+        <!-- Phone -->
+        <a href="tel:9977073839" style="color:#fff; text-decoration:none; display:flex; align-items:center; gap:8px;">
+            <i class="fas fa-phone"></i>
+            <span>9977073839</span>
+        </a>
+
+        <!-- Instagram 1 -->
+        <a href="https://instagram.com/ntg.justzubair" target="_blank" style="color:#fff; text-decoration:none; display:flex; align-items:center; gap:8px;">
+            <i class="fab fa-instagram"></i>
+            <span>@ntg.justzubair</span>
+        </a>
+
+        <!-- Instagram 2 -->
+        <a href="https://instagram.com/unseen._.diaries" target="_blank" style="color:#fff; text-decoration:none; display:flex; align-items:center; gap:8px;">
+            <i class="fab fa-instagram"></i>
+            <span>@unseen._.diaries</span>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:medicoboy78@gmail.com" style="color:#fff; text-decoration:none; display:flex; align-items:center; gap:8px;">
+            <i class="fas fa-envelope"></i>
+            <span>medicoboy78@gmail.com</span>
+        </a>
+    </div>
+</footer>
+<script src="main.js">main.js</script>
